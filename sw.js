@@ -1,6 +1,6 @@
 /* Universe Maker service worker. Cache-first, versioned.
    Bump the cache name when shipping a new build. */
-const CACHE = 'universe-maker-v2';
+const CACHE = 'universe-maker-v3';
 
 const CORE = [
   './',
